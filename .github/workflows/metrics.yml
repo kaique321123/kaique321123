@@ -1,0 +1,50 @@
+name: GitHub Metrics
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # Atualiza todo dia às 00h (BRT)
+  workflow_dispatch:     # Permite rodar manualmente na aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate dark metrics
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics-dark.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: kaique321123
+          template: classic
+          base: repositories
+          config_timezone: America/Sao_Paulo
+          config_display: large
+          use_prebuilt_image: yes
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 6
+          plugin_languages_details: percentage
+          plugin_languages_indepth: yes
+          plugin_languages_analysis_timeout: 15
+          config_presets: https://raw.githubusercontent.com/lowlighter/metrics/master/presets/dark/preset.yaml
+
+      - name: Generate light metrics
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics-light.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: kaique321123
+          template: classic
+          base: repositories
+          config_timezone: America/Sao_Paulo
+          config_display: large
+          use_prebuilt_image: yes
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 6
+          plugin_languages_details: percentage
+          plugin_languages_indepth: yes
+          plugin_languages_analysis_timeout: 15
