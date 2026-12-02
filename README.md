@@ -55,23 +55,11 @@
 ### 📈 Estatísticas no GitHub
 
 <div align="center">
-
-  <a href="https://github.com/kaique321123">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kaique321123&show_icons=true&count_private=true&theme=github_dark&hide_border=true&bg_color=00000000" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=kaique321123&show_icons=true&count_private=true&theme=default&hide_border=true&bg_color=00000000" />
-      <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=kaique321123&show_icons=true&count_private=true&theme=default&hide_border=true&bg_color=00000000" />
-    </picture>
-  </a>
-
-  <a href="https://github.com/kaique321123">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kaique321123&layout=donut&theme=github_dark&hide_border=true&bg_color=00000000" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kaique321123&layout=donut&theme=default&hide_border=true&bg_color=00000000" />
-      <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaique321123&layout=donut&theme=default&hide_border=true&bg_color=00000000" />
-    </picture>
-  </a>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg" />
+    <img alt="GitHub Metrics" src="./github-metrics-light.svg" />
+  </picture>
 </div>
 
 ---
